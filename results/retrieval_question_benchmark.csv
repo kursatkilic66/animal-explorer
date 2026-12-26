@@ -1,0 +1,23 @@
+question,expected,top1,top1_distance,rank,reciprocal_rank,hit@3,hit@6
+What do butterflies and caterpillars eat?,KB-01-03,KB-01-03,0.2818,1,1.0,1,1
+How does a butterfly develop from egg to adult?,KB-01-05,KB-01-05,0.272,1,1.0,1,1
+How do cats communicate with each other and with people?,KB-02-04,KB-02-04,0.345,1,1.0,1,1
+What does a domestic cat look like?,KB-02-01,KB-02-01,0.2652,1,1.0,1,1
+Where are chickens kept and where did they come from?,KB-03-02,KB-03-02,0.3263,1,1.0,1,1
+What do chickens eat?,KB-03-03,KB-03-03,0.209,1,1.0,1,1
+How do cows digest grass?,KB-04-03,KB-04-03,0.2688,1,1.0,1,1
+What role do cattle play for people and the environment?,KB-04-06,KB-04-06,0.2353,1,1.0,1,1
+How do dogs communicate?,KB-05-04,KB-05-04,0.3333,1,1.0,1,1
+How long is a dog's pregnancy and how do puppies develop?,KB-05-05,KB-05-05,0.3563,1,1.0,1,1
+Where do elephants live?,KB-06-02,KB-06-02,0.2211,1,1.0,1,1
+What do elephants eat each day?,KB-06-03,KB-06-03,0.3218,1,1.0,1,1
+How do elephants communicate and live in family groups?,KB-06-04,KB-06-04,0.2242,1,1.0,1,1
+What are the physical features of a horse?,KB-07-01,KB-07-01,0.3298,1,1.0,1,1
+How do foals grow up?,KB-07-05,KB-07-05,0.4449,1,1.0,1,1
+What do sheep eat and how do they graze?,KB-08-03,KB-08-03,0.2509,1,1.0,1,1
+Why do sheep stay together in flocks?,KB-08-04,KB-08-04,0.2186,1,1.0,1,1
+How do spiders catch their prey?,KB-09-03,KB-09-03,0.2493,1,1.0,1,1
+Why are spiders important in ecosystems?,KB-09-06,KB-09-06,0.2922,1,1.0,1,1
+Where do squirrels live?,KB-10-02,KB-10-02,0.2345,1,1.0,1,1
+How do squirrels store food for winter?,KB-10-04,KB-10-03,0.339,5,0.2,0,1
+What are some interesting facts about squirrels?,KB-10-06,KB-10-01,0.4133,4,0.25,0,1

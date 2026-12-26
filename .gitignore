@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Recreated by the scripts
+chroma_db/
+data/test_images/*.jpg
+data/failure_images/*.png

@@ -1,0 +1,20 @@
+{
+  "source_file": "knowledge_base/animal_explorer_knowledge_base.jsonl",
+  "n_documents": 54,
+  "collection": "animal_explorer_kb_no_elephant",
+  "excluded_animal": "Elephant",
+  "persist_directory": "chroma_db",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_dimension": 384,
+  "distance": "cosine (distance = 1 - cosine similarity, normalized embeddings)",
+  "metadata_fields": [
+    "record_id",
+    "animal_label",
+    "topic",
+    "classification",
+    "scope_note",
+    "sources",
+    "source_document"
+  ],
+  "build_seconds": 9.6
+}

@@ -1,0 +1,8 @@
+{
+  "python_version": "3.13.18",
+  "torch_version": "2.14.1+cu130",
+  "cuda_version": "13.0",
+  "gpu": "Tesla T4",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "seed": 42
+}

@@ -1,0 +1,48 @@
+{
+  "label_query_example": "Elephant: identification and physical characteristics, habitat, diet and feeding, behavior, life cycle and interesting facts about the elephant",
+  "A_label_queries": [
+    {
+      "k": 3,
+      "label_filter": false,
+      "label_precision": 1.0,
+      "topic_coverage": 0.5,
+      "mean_distance": 0.3693,
+      "max_distance": 0.388
+    },
+    {
+      "k": 3,
+      "label_filter": true,
+      "label_precision": 1.0,
+      "topic_coverage": 0.5,
+      "mean_distance": 0.3693,
+      "max_distance": 0.388
+    },
+    {
+      "k": 6,
+      "label_filter": false,
+      "label_precision": 1.0,
+      "topic_coverage": 1.0,
+      "mean_distance": 0.4083,
+      "max_distance": 0.4721
+    },
+    {
+      "k": 6,
+      "label_filter": true,
+      "label_precision": 1.0,
+      "topic_coverage": 1.0,
+      "mean_distance": 0.4083,
+      "max_distance": 0.4721
+    }
+  ],
+  "B_question_benchmark": {
+    "hit@3": 0.9091,
+    "hit@6": 1.0,
+    "MRR": 0.9295
+  },
+  "C_distance_check": {
+    "in_scope_best_distance_max": 0.4449,
+    "in_scope_best_distance_mean": 0.2924,
+    "out_of_scope_best_distance_min": 0.5069,
+    "out_of_scope_best_distance_mean": 0.6835
+  }
+}

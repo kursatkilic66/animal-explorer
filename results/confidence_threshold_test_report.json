@@ -1,0 +1,11 @@
+{
+  "threshold": 0.91,
+  "test_accuracy_all": 0.9683078664402943,
+  "test_coverage": 0.9468024900962083,
+  "test_accepted_accuracy": 0.9877465630603706,
+  "test_errors_caught": 0.6339285714285714,
+  "test_correct_rejected": 0.03419053185271771,
+  "n_uncertain": 188,
+  "n_errors_total": 112,
+  "n_errors_passed_as_confident": 41
+}

@@ -1,0 +1,43 @@
+{
+  "image_path": "data/test_images/Sheep_17098.jpg",
+  "true_label": "Sheep",
+  "collection_name": "animal_explorer_kb",
+  "predicted_label": "Sheep",
+  "confidence": 0.5407,
+  "top_predictions": [
+    {
+      "label": "Sheep",
+      "confidence": 0.5407
+    },
+    {
+      "label": "Cow",
+      "confidence": 0.4564
+    },
+    {
+      "label": "Horse",
+      "confidence": 0.0022
+    }
+  ],
+  "classification_status": "uncertain",
+  "retrieval_status": "skipped",
+  "report": "# Animal Explorer Report: Uncertain classification\n\n## Animal Identification\n- **Predicted animal:** Sheep\n- **Classification confidence:** 0.5407 (threshold 0.91)\n- **Top predictions:** Sheep (0.541), Cow (0.456), Horse (0.002)\n- **Image:** `Sheep_17098.jpg`\n\n## Retrieved Animal Information\nThe classifier's confidence (0.541) is below the reliability threshold (0.91). The prediction is **not** treated as reliable, so no animal facts are presented. Please check the image or confirm the animal manually.\n\n## Evidence\nNo knowledge base passages were retrieved (retrieval skipped).\n\n## System Information\n- **Classification status:** uncertain\n- **Retrieval status:** skipped\n- **Report type:** uncertain\n- **Warnings:** Low classification confidence: 0.541 < threshold 0.91",
+  "report_type": "uncertain",
+  "status": "completed (uncertain)",
+  "warnings": [
+    "Low classification confidence: 0.541 < threshold 0.91"
+  ],
+  "errors": [],
+  "visited_nodes": [
+    "classify_image",
+    "check_prediction",
+    "uncertain_report",
+    "finish"
+  ],
+  "timings": [
+    {
+      "node": "classify_image",
+      "seconds": 0.0245
+    }
+  ],
+  "total_seconds": 0.027
+}

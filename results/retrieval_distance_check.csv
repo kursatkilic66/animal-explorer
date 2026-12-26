@@ -1,0 +1,29 @@
+query,in_scope,best_distance
+What do butterflies and caterpillars eat?,True,0.2818
+How does a butterfly develop from egg to adult?,True,0.272
+How do cats communicate with each other and with people?,True,0.345
+What does a domestic cat look like?,True,0.2652
+Where are chickens kept and where did they come from?,True,0.3263
+What do chickens eat?,True,0.209
+How do cows digest grass?,True,0.2688
+What role do cattle play for people and the environment?,True,0.2353
+How do dogs communicate?,True,0.3333
+How long is a dog's pregnancy and how do puppies develop?,True,0.3563
+Where do elephants live?,True,0.2211
+What do elephants eat each day?,True,0.3218
+How do elephants communicate and live in family groups?,True,0.2242
+What are the physical features of a horse?,True,0.3298
+How do foals grow up?,True,0.4449
+What do sheep eat and how do they graze?,True,0.2509
+Why do sheep stay together in flocks?,True,0.2186
+How do spiders catch their prey?,True,0.2493
+Why are spiders important in ecosystems?,True,0.2922
+Where do squirrels live?,True,0.2345
+How do squirrels store food for winter?,True,0.339
+What are some interesting facts about squirrels?,True,0.4133
+Where do penguins live and what do they eat?,False,0.5069
+How do sharks hunt in the ocean?,False,0.6921
+What is the diet of a giraffe?,False,0.5292
+How do bees make honey?,False,0.6736
+How does a car engine work?,False,0.7775
+What is the capital of France?,False,0.9217

@@ -1,0 +1,126 @@
+{
+  "image_path": "data/test_images/Dog_8224.jpg",
+  "true_label": "Dog",
+  "collection_name": "animal_explorer_kb",
+  "predicted_label": "Dog",
+  "confidence": 1.0,
+  "top_predictions": [
+    {
+      "label": "Dog",
+      "confidence": 1.0
+    },
+    {
+      "label": "Horse",
+      "confidence": 0.0
+    },
+    {
+      "label": "Squirrel",
+      "confidence": 0.0
+    }
+  ],
+  "classification_status": "confident",
+  "retrieval_query": "Dog: identification and physical characteristics, habitat, diet and feeding, behavior, life cycle and interesting facts about the dog",
+  "retrieval_attempts": 1,
+  "retrieved_docs": [
+    {
+      "record_id": "KB-05-01",
+      "animal_label": "Dog",
+      "topic": "Identification",
+      "distance": 0.4058,
+      "similarity": 0.5942,
+      "text": "Dog. The domestic dog is a mammal in the family Canidae and is closely related to wolves. Dogs have four legs, fur or hair, a keen sense of smell, and teeth adapted for a varied animal-based diet. Breeds differ markedly in height, body build, ear shape, muzzle length, and coat. A single visual category called dog can therefore contain large variation.",
+      "sources": "Encyclopaedia Britannica - Dog; American Kennel Club - Dog Breeds"
+    },
+    {
+      "record_id": "KB-05-02",
+      "animal_label": "Dog",
+      "topic": "Habitat and distribution",
+      "distance": 0.4569,
+      "similarity": 0.5431,
+      "text": "Dog. Dogs live alongside humans around the world in cities, villages, farms, and rural settlements. Working dogs may be found in fields, mountainous terrain, or specialized service settings. Their needs include shelter, food, clean water, movement, and social interaction. Feral and free-ranging dogs exist in some regions, but most domestic dogs are directly or indirectly associated with people.",
+      "sources": "Encyclopaedia Britannica - Dog; American Kennel Club - Dog Breeds"
+    },
+    {
+      "record_id": "KB-05-03",
+      "animal_label": "Dog",
+      "topic": "Diet and feeding",
+      "distance": 0.4577,
+      "similarity": 0.5423,
+      "text": "Dog. Domestic dogs are generally flexible eaters and can digest a mix of animal and plant-derived ingredients when their diets are nutritionally complete. Their nutritional needs differ from those of obligate carnivores such as cats. Dogs should receive balanced food suitable for their age and health. Some human foods and substances are unsafe for dogs.",
+      "sources": "Encyclopaedia Britannica - Dog; American Kennel Club - Dog Breeds"
+    },
+    {
+      "record_id": "KB-05-04",
+      "animal_label": "Dog",
+      "topic": "Behavior and communication",
+      "distance": 0.4647,
+      "similarity": 0.5353,
+      "text": "Dog. Dogs use barking, whining, posture, facial expressions, tail movement, scent, and body orientation to communicate. They can learn associations between cues and rewards, enabling training for companionship and work. Some breeds have strong herding, retrieving, guarding, or tracking tendencies, but individual temperament also depends on experience and environment.",
+      "sources": "Encyclopaedia Britannica - Dog; American Kennel Club - Dog Breeds"
+    },
+    {
+      "record_id": "KB-05-06",
+      "animal_label": "Dog",
+      "topic": "Ecological role and interesting facts",
+      "distance": 0.4889,
+      "similarity": 0.5111,
+      "text": "Dog. Dogs assist people in companionship, search-and-rescue, guiding, detection, herding, and many other tasks. Their sense of smell is especially developed, which supports scent-based work. Dogs are highly diverse because of selective breeding. Responsible ownership includes training, veterinary care, exercise, and prevention of unwanted impacts on wildlife.",
+      "sources": "Encyclopaedia Britannica - Dog; American Kennel Club - Dog Breeds"
+    },
+    {
+      "record_id": "KB-05-05",
+      "animal_label": "Dog",
+      "topic": "Life cycle and reproduction",
+      "distance": 0.5095,
+      "similarity": 0.4905,
+      "text": "Dog. Dogs give birth to live young called puppies. Puppies initially depend on milk and care, then gradually develop mobility and social skills. Early social experiences affect behavior. Many dogs reach physical maturity within roughly one to two years, with timing varying by breed size. Lifespan depends on breed, genetics, health, and care.",
+      "sources": "Encyclopaedia Britannica - Dog; American Kennel Club - Dog Breeds"
+    }
+  ],
+  "evidence_ok": true,
+  "evidence_details": {
+    "n_retrieved": 6,
+    "n_relevant": 6,
+    "best_distance": 0.4058,
+    "rules": {
+      "best_distance_max": 0.48,
+      "passage_distance_max": 0.6,
+      "min_relevant_passages": 3
+    },
+    "covered_sections": [
+      "Behavior",
+      "Diet",
+      "General description",
+      "Habitat",
+      "Interesting facts",
+      "Life cycle"
+    ],
+    "missing_sections": [],
+    "attempt": 1
+  },
+  "retrieval_status": "sufficient",
+  "report": "# Animal Explorer Report: Dog\n\n## Animal Identification\n- **Predicted animal:** Dog\n- **Classification confidence:** 1.0000 (threshold 0.91)\n- **Top predictions:** Dog (1.000), Horse (0.000), Squirrel (0.000)\n- **Image:** `Dog_8224.jpg`\n\n## Retrieved Animal Information\n### General description\nThe domestic dog is a mammal in the family Canidae and is closely related to wolves. Dogs have four legs, fur or hair, a keen sense of smell, and teeth adapted for a varied animal-based diet. Breeds differ markedly in height, body build, ear shape, muzzle length, and coat. A single visual category called dog can therefore contain large variation. [KB-05-01]\n\n### Habitat\nDogs live alongside humans around the world in cities, villages, farms, and rural settlements. Working dogs may be found in fields, mountainous terrain, or specialized service settings. Their needs include shelter, food, clean water, movement, and social interaction. Feral and free-ranging dogs exist in some regions, but most domestic dogs are directly or indirectly associated with people. [KB-05-02]\n\n### Diet\nDomestic dogs are generally flexible eaters and can digest a mix of animal and plant-derived ingredients when their diets are nutritionally complete. Their nutritional needs differ from those of obligate carnivores such as cats. Dogs should receive balanced food suitable for their age and health. Some human foods and substances are unsafe for dogs. [KB-05-03]\n\n### Behavior\nDogs use barking, whining, posture, facial expressions, tail movement, scent, and body orientation to communicate. They can learn associations between cues and rewards, enabling training for companionship and work. Some breeds have strong herding, retrieving, guarding, or tracking tendencies, but individual temperament also depends on experience and environment. [KB-05-04]\n\n### Life cycle\nDogs give birth to live young called puppies. Puppies initially depend on milk and care, then gradually develop mobility and social skills. Early social experiences affect behavior. Many dogs reach physical maturity within roughly one to two years, with timing varying by breed size. Lifespan depends on breed, genetics, health, and care. [KB-05-05]\n\n### Interesting facts\nDogs assist people in companionship, search-and-rescue, guiding, detection, herding, and many other tasks. Their sense of smell is especially developed, which supports scent-based work. Dogs are highly diverse because of selective breeding. Responsible ownership includes training, veterinary care, exercise, and prevention of unwanted impacts on wildlife. [KB-05-06]\n\n## Evidence\n| Record ID | Topic | Distance | Similarity | Sources |\n|---|---|---|---|---|\n| KB-05-01 | Identification | 0.4058 | 0.5942 | Encyclopaedia Britannica - Dog; American Kennel Club - Dog Breeds |\n| KB-05-02 | Habitat and distribution | 0.4569 | 0.5431 | Encyclopaedia Britannica - Dog; American Kennel Club - Dog Breeds |\n| KB-05-03 | Diet and feeding | 0.4577 | 0.5423 | Encyclopaedia Britannica - Dog; American Kennel Club - Dog Breeds |\n| KB-05-04 | Behavior and communication | 0.4647 | 0.5353 | Encyclopaedia Britannica - Dog; American Kennel Club - Dog Breeds |\n| KB-05-06 | Ecological role and interesting facts | 0.4889 | 0.5111 | Encyclopaedia Britannica - Dog; American Kennel Club - Dog Breeds |\n| KB-05-05 | Life cycle and reproduction | 0.5095 | 0.4905 | Encyclopaedia Britannica - Dog; American Kennel Club - Dog Breeds |\n\n## System Information\n- **Classification status:** confident\n- **Retrieval status:** sufficient\n- **Report type:** grounded\n- **Evidence check:** 6/6 relevant passages, best distance 0.4058, attempt 1\n- **Warnings:** none",
+  "report_type": "grounded",
+  "status": "completed (grounded)",
+  "warnings": [],
+  "errors": [],
+  "visited_nodes": [
+    "classify_image",
+    "check_prediction",
+    "retrieve_information",
+    "check_evidence",
+    "generate_report",
+    "finish"
+  ],
+  "timings": [
+    {
+      "node": "classify_image",
+      "seconds": 0.0231
+    },
+    {
+      "node": "retrieve_information",
+      "seconds": 0.0128
+    }
+  ],
+  "total_seconds": 0.038
+}

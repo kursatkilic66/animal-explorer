@@ -1,0 +1,39 @@
+{
+  "model": "google/efficientnet-b0",
+  "architecture": "EfficientNet-B0 (ImageNet-1k pretrained), new 10-class head",
+  "seed": 42,
+  "img_size": 224,
+  "batch_size": 32,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "optimizer": "AdamW",
+  "loss": "CrossEntropyLoss",
+  "scheduler": "CosineAnnealingLR",
+  "max_epochs": 10,
+  "early_stopping_patience": 3,
+  "mixed_precision": true,
+  "augmentation": "RandomResizedCrop(0.7-1.0), HorizontalFlip, ColorJitter(0.2)",
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.47853944,
+      0.4732864,
+      0.47434163
+    ]
+  },
+  "selection_metric": "validation macro F1",
+  "best_epoch": 5,
+  "best_val_macro_f1": 0.9678940116060103,
+  "environment": {
+    "python_version": "3.13.18",
+    "torch_version": "2.14.1+cu130",
+    "cuda_version": "13.0",
+    "gpu": "Tesla T4",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "seed": 42
+  }
+}

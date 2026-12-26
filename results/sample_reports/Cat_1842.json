@@ -1,0 +1,126 @@
+{
+  "image_path": "data/test_images/Cat_1842.jpg",
+  "true_label": "Cat",
+  "collection_name": "animal_explorer_kb",
+  "predicted_label": "Cat",
+  "confidence": 1.0,
+  "top_predictions": [
+    {
+      "label": "Cat",
+      "confidence": 1.0
+    },
+    {
+      "label": "Dog",
+      "confidence": 0.0
+    },
+    {
+      "label": "Squirrel",
+      "confidence": 0.0
+    }
+  ],
+  "classification_status": "confident",
+  "retrieval_query": "Cat: identification and physical characteristics, habitat, diet and feeding, behavior, life cycle and interesting facts about the cat",
+  "retrieval_attempts": 1,
+  "retrieved_docs": [
+    {
+      "record_id": "KB-02-01",
+      "animal_label": "Cat",
+      "topic": "Identification",
+      "distance": 0.3821,
+      "similarity": 0.6179,
+      "text": "Cat. The domestic cat (Felis catus) is a small carnivorous mammal in the family Felidae. Cats have flexible bodies, whiskers, retractable claws on most toes, and forward-facing eyes. They have excellent balance and agile movements. Domestic cats vary greatly in fur color, pattern, hair length, and body size.",
+      "sources": "BBC Earth - Cat facts; NCBI Taxonomy - Felis catus"
+    },
+    {
+      "record_id": "KB-02-03",
+      "animal_label": "Cat",
+      "topic": "Diet and feeding",
+      "distance": 0.4295,
+      "similarity": 0.5705,
+      "text": "Cat. Cats are obligate carnivores, meaning their nutritional needs depend on nutrients normally supplied by animal-based food. Their natural hunting behavior targets small mammals, birds, and other small animals. Pet cats are typically fed formulated diets intended to provide necessary nutrients. The fact that cats sometimes chew plants does not make them herbivores.",
+      "sources": "BBC Earth - Cat facts; NCBI Taxonomy - Felis catus"
+    },
+    {
+      "record_id": "KB-02-02",
+      "animal_label": "Cat",
+      "topic": "Habitat and distribution",
+      "distance": 0.4346,
+      "similarity": 0.5654,
+      "text": "Cat. Domestic cats live with people in homes, farms, villages, and cities across much of the world. Free-ranging and feral cats may also live in rural areas and other landscapes. Their widespread distribution results from long-term association with humans rather than a single natural wild habitat. Cats require access to food, water, shelter, and safe resting places.",
+      "sources": "BBC Earth - Cat facts; NCBI Taxonomy - Felis catus"
+    },
+    {
+      "record_id": "KB-02-04",
+      "animal_label": "Cat",
+      "topic": "Behavior and communication",
+      "distance": 0.4763,
+      "similarity": 0.5237,
+      "text": "Cat. Cats communicate using body posture, tail position, vocalizations, scent marking, and facial expressions. They often groom their coats and spend substantial time resting. Many cats are active around dawn and dusk, though household routines influence activity. Scratching can help maintain claws and communicate through visual and scent marks.",
+      "sources": "BBC Earth - Cat facts; NCBI Taxonomy - Felis catus"
+    },
+    {
+      "record_id": "KB-02-05",
+      "animal_label": "Cat",
+      "topic": "Life cycle and reproduction",
+      "distance": 0.4843,
+      "similarity": 0.5157,
+      "text": "Cat. Cats give birth to live young called kittens. Newborn kittens are dependent on their mother for warmth, milk, and care. Kittens gradually develop coordination, vision, social behavior, and hunting skills. Adult cats can reproduce more than once in a year under favorable conditions. Lifespan depends on health care, environment, and whether a cat lives indoors or outdoors.",
+      "sources": "BBC Earth - Cat facts; NCBI Taxonomy - Felis catus"
+    },
+    {
+      "record_id": "KB-02-06",
+      "animal_label": "Cat",
+      "topic": "Ecological role and interesting facts",
+      "distance": 0.4994,
+      "similarity": 0.5006,
+      "text": "Cat. Cats have lived alongside people for thousands of years and historically helped control rodents. Their whiskers provide sensory information near the face, and their hearing can detect high-frequency sounds. Outdoors, predation by free-ranging cats can affect wildlife, especially small birds and mammals. Responsible pet care includes appropriate nutrition and veterinary care.",
+      "sources": "BBC Earth - Cat facts; NCBI Taxonomy - Felis catus"
+    }
+  ],
+  "evidence_ok": true,
+  "evidence_details": {
+    "n_retrieved": 6,
+    "n_relevant": 6,
+    "best_distance": 0.3821,
+    "rules": {
+      "best_distance_max": 0.48,
+      "passage_distance_max": 0.6,
+      "min_relevant_passages": 3
+    },
+    "covered_sections": [
+      "Behavior",
+      "Diet",
+      "General description",
+      "Habitat",
+      "Interesting facts",
+      "Life cycle"
+    ],
+    "missing_sections": [],
+    "attempt": 1
+  },
+  "retrieval_status": "sufficient",
+  "report": "# Animal Explorer Report: Cat\n\n## Animal Identification\n- **Predicted animal:** Cat\n- **Classification confidence:** 1.0000 (threshold 0.91)\n- **Top predictions:** Cat (1.000), Dog (0.000), Squirrel (0.000)\n- **Image:** `Cat_1842.jpg`\n\n## Retrieved Animal Information\n### General description\nThe domestic cat (Felis catus) is a small carnivorous mammal in the family Felidae. Cats have flexible bodies, whiskers, retractable claws on most toes, and forward-facing eyes. They have excellent balance and agile movements. Domestic cats vary greatly in fur color, pattern, hair length, and body size. [KB-02-01]\n\n### Habitat\nDomestic cats live with people in homes, farms, villages, and cities across much of the world. Free-ranging and feral cats may also live in rural areas and other landscapes. Their widespread distribution results from long-term association with humans rather than a single natural wild habitat. Cats require access to food, water, shelter, and safe resting places. [KB-02-02]\n\n### Diet\nCats are obligate carnivores, meaning their nutritional needs depend on nutrients normally supplied by animal-based food. Their natural hunting behavior targets small mammals, birds, and other small animals. Pet cats are typically fed formulated diets intended to provide necessary nutrients. The fact that cats sometimes chew plants does not make them herbivores. [KB-02-03]\n\n### Behavior\nCats communicate using body posture, tail position, vocalizations, scent marking, and facial expressions. They often groom their coats and spend substantial time resting. Many cats are active around dawn and dusk, though household routines influence activity. Scratching can help maintain claws and communicate through visual and scent marks. [KB-02-04]\n\n### Life cycle\nCats give birth to live young called kittens. Newborn kittens are dependent on their mother for warmth, milk, and care. Kittens gradually develop coordination, vision, social behavior, and hunting skills. Adult cats can reproduce more than once in a year under favorable conditions. Lifespan depends on health care, environment, and whether a cat lives indoors or outdoors. [KB-02-05]\n\n### Interesting facts\nCats have lived alongside people for thousands of years and historically helped control rodents. Their whiskers provide sensory information near the face, and their hearing can detect high-frequency sounds. Outdoors, predation by free-ranging cats can affect wildlife, especially small birds and mammals. Responsible pet care includes appropriate nutrition and veterinary care. [KB-02-06]\n\n## Evidence\n| Record ID | Topic | Distance | Similarity | Sources |\n|---|---|---|---|---|\n| KB-02-01 | Identification | 0.3821 | 0.6179 | BBC Earth - Cat facts; NCBI Taxonomy - Felis catus |\n| KB-02-03 | Diet and feeding | 0.4295 | 0.5705 | BBC Earth - Cat facts; NCBI Taxonomy - Felis catus |\n| KB-02-02 | Habitat and distribution | 0.4346 | 0.5654 | BBC Earth - Cat facts; NCBI Taxonomy - Felis catus |\n| KB-02-04 | Behavior and communication | 0.4763 | 0.5237 | BBC Earth - Cat facts; NCBI Taxonomy - Felis catus |\n| KB-02-05 | Life cycle and reproduction | 0.4843 | 0.5157 | BBC Earth - Cat facts; NCBI Taxonomy - Felis catus |\n| KB-02-06 | Ecological role and interesting facts | 0.4994 | 0.5006 | BBC Earth - Cat facts; NCBI Taxonomy - Felis catus |\n\n## System Information\n- **Classification status:** confident\n- **Retrieval status:** sufficient\n- **Report type:** grounded\n- **Evidence check:** 6/6 relevant passages, best distance 0.3821, attempt 1\n- **Warnings:** none",
+  "report_type": "grounded",
+  "status": "completed (grounded)",
+  "warnings": [],
+  "errors": [],
+  "visited_nodes": [
+    "classify_image",
+    "check_prediction",
+    "retrieve_information",
+    "check_evidence",
+    "generate_report",
+    "finish"
+  ],
+  "timings": [
+    {
+      "node": "classify_image",
+      "seconds": 0.024
+    },
+    {
+      "node": "retrieve_information",
+      "seconds": 0.009
+    }
+  ],
+  "total_seconds": 0.034
+}

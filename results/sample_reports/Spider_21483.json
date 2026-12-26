@@ -1,0 +1,126 @@
+{
+  "image_path": "data/test_images/Spider_21483.jpg",
+  "true_label": "Spider",
+  "collection_name": "animal_explorer_kb",
+  "predicted_label": "Spider",
+  "confidence": 1.0,
+  "top_predictions": [
+    {
+      "label": "Spider",
+      "confidence": 1.0
+    },
+    {
+      "label": "Dog",
+      "confidence": 0.0
+    },
+    {
+      "label": "Squirrel",
+      "confidence": 0.0
+    }
+  ],
+  "classification_status": "confident",
+  "retrieval_query": "Spider: identification and physical characteristics, habitat, diet and feeding, behavior, life cycle and interesting facts about the spider",
+  "retrieval_attempts": 1,
+  "retrieved_docs": [
+    {
+      "record_id": "KB-09-02",
+      "animal_label": "Spider",
+      "topic": "Habitat and distribution",
+      "distance": 0.3372,
+      "similarity": 0.6628,
+      "text": "Spider. Spiders are found in forests, grasslands, deserts, wetlands, gardens, houses, and many other environments. Different species live in leaf litter, soil, vegetation, webs, burrows, or crevices. Many spiders choose locations with suitable prey and shelter. Their distribution is broad, but individual species can have narrow habitat needs.",
+      "sources": "Australian Museum - Spiders; BBC Earth - Spider facts"
+    },
+    {
+      "record_id": "KB-09-01",
+      "animal_label": "Spider",
+      "topic": "Identification",
+      "distance": 0.3633,
+      "similarity": 0.6367,
+      "text": "Spider. A spider is an arachnid in the order Araneae, not an insect. Spiders usually have eight walking legs, two main body regions, and an external skeleton. Their mouthparts include fangs, and most have venom used to subdue prey. Eyes, body shape, and color vary widely. Spider silk is produced by specialized glands and released through spinnerets.",
+      "sources": "Australian Museum - Spiders; BBC Earth - Spider facts"
+    },
+    {
+      "record_id": "KB-09-03",
+      "animal_label": "Spider",
+      "topic": "Diet and feeding",
+      "distance": 0.3725,
+      "similarity": 0.6275,
+      "text": "Spider. Most spiders are predators that eat insects or other small invertebrates. Some species catch prey with sticky webs, while others stalk, ambush, or chase prey. Spiders generally immobilize or break down food with venom and digestive fluids before ingestion. There are exceptions to common feeding patterns, but plant-eating is unusual among spiders.",
+      "sources": "Australian Museum - Spiders; BBC Earth - Spider facts"
+    },
+    {
+      "record_id": "KB-09-06",
+      "animal_label": "Spider",
+      "topic": "Ecological role and interesting facts",
+      "distance": 0.3757,
+      "similarity": 0.6243,
+      "text": "Spider. Spiders help regulate populations of insects and other small animals, making them important predators in food webs. Spider silk combines flexibility and strength, making it a subject of biomaterials research. Arachnids and insects are both arthropods, but spiders have eight legs whereas adult insects have six.",
+      "sources": "Australian Museum - Spiders; BBC Earth - Spider facts"
+    },
+    {
+      "record_id": "KB-09-05",
+      "animal_label": "Spider",
+      "topic": "Life cycle and reproduction",
+      "distance": 0.4628,
+      "similarity": 0.5372,
+      "text": "Spider. Spiders lay eggs, often protected by silk egg sacs. Young spiders hatch and grow through a series of molts because their exoskeleton cannot expand continuously. Some mothers guard eggs or young, while others provide little parental care. Development time and lifespan vary greatly by species and environmental conditions.",
+      "sources": "Australian Museum - Spiders; BBC Earth - Spider facts"
+    },
+    {
+      "record_id": "KB-09-04",
+      "animal_label": "Spider",
+      "topic": "Behavior and adaptations",
+      "distance": 0.4765,
+      "similarity": 0.5235,
+      "text": "Spider. All spiders make silk, but not every spider builds a prey-catching web. Silk may be used for safety lines, egg sacs, shelters, or dispersal. Some spiders detect movement through vibrations; jumping spiders rely heavily on vision. Many species avoid people. Only a small minority are medically important to humans, so identification should not be based on fear alone.",
+      "sources": "Australian Museum - Spiders; BBC Earth - Spider facts"
+    }
+  ],
+  "evidence_ok": true,
+  "evidence_details": {
+    "n_retrieved": 6,
+    "n_relevant": 6,
+    "best_distance": 0.3372,
+    "rules": {
+      "best_distance_max": 0.48,
+      "passage_distance_max": 0.6,
+      "min_relevant_passages": 3
+    },
+    "covered_sections": [
+      "Behavior",
+      "Diet",
+      "General description",
+      "Habitat",
+      "Interesting facts",
+      "Life cycle"
+    ],
+    "missing_sections": [],
+    "attempt": 1
+  },
+  "retrieval_status": "sufficient",
+  "report": "# Animal Explorer Report: Spider\n\n## Animal Identification\n- **Predicted animal:** Spider\n- **Classification confidence:** 1.0000 (threshold 0.91)\n- **Top predictions:** Spider (1.000), Dog (0.000), Squirrel (0.000)\n- **Image:** `Spider_21483.jpg`\n\n## Retrieved Animal Information\n### General description\nA spider is an arachnid in the order Araneae, not an insect. Spiders usually have eight walking legs, two main body regions, and an external skeleton. Their mouthparts include fangs, and most have venom used to subdue prey. Eyes, body shape, and color vary widely. Spider silk is produced by specialized glands and released through spinnerets. [KB-09-01]\n\n### Habitat\nSpiders are found in forests, grasslands, deserts, wetlands, gardens, houses, and many other environments. Different species live in leaf litter, soil, vegetation, webs, burrows, or crevices. Many spiders choose locations with suitable prey and shelter. Their distribution is broad, but individual species can have narrow habitat needs. [KB-09-02]\n\n### Diet\nMost spiders are predators that eat insects or other small invertebrates. Some species catch prey with sticky webs, while others stalk, ambush, or chase prey. Spiders generally immobilize or break down food with venom and digestive fluids before ingestion. There are exceptions to common feeding patterns, but plant-eating is unusual among spiders. [KB-09-03]\n\n### Behavior\nAll spiders make silk, but not every spider builds a prey-catching web. Silk may be used for safety lines, egg sacs, shelters, or dispersal. Some spiders detect movement through vibrations; jumping spiders rely heavily on vision. Many species avoid people. Only a small minority are medically important to humans, so identification should not be based on fear alone. [KB-09-04]\n\n### Life cycle\nSpiders lay eggs, often protected by silk egg sacs. Young spiders hatch and grow through a series of molts because their exoskeleton cannot expand continuously. Some mothers guard eggs or young, while others provide little parental care. Development time and lifespan vary greatly by species and environmental conditions. [KB-09-05]\n\n### Interesting facts\nSpiders help regulate populations of insects and other small animals, making them important predators in food webs. Spider silk combines flexibility and strength, making it a subject of biomaterials research. Arachnids and insects are both arthropods, but spiders have eight legs whereas adult insects have six. [KB-09-06]\n\n## Evidence\n| Record ID | Topic | Distance | Similarity | Sources |\n|---|---|---|---|---|\n| KB-09-02 | Habitat and distribution | 0.3372 | 0.6628 | Australian Museum - Spiders; BBC Earth - Spider facts |\n| KB-09-01 | Identification | 0.3633 | 0.6367 | Australian Museum - Spiders; BBC Earth - Spider facts |\n| KB-09-03 | Diet and feeding | 0.3725 | 0.6275 | Australian Museum - Spiders; BBC Earth - Spider facts |\n| KB-09-06 | Ecological role and interesting facts | 0.3757 | 0.6243 | Australian Museum - Spiders; BBC Earth - Spider facts |\n| KB-09-05 | Life cycle and reproduction | 0.4628 | 0.5372 | Australian Museum - Spiders; BBC Earth - Spider facts |\n| KB-09-04 | Behavior and adaptations | 0.4765 | 0.5235 | Australian Museum - Spiders; BBC Earth - Spider facts |\n\n## System Information\n- **Classification status:** confident\n- **Retrieval status:** sufficient\n- **Report type:** grounded\n- **Evidence check:** 6/6 relevant passages, best distance 0.3372, attempt 1\n- **Warnings:** none",
+  "report_type": "grounded",
+  "status": "completed (grounded)",
+  "warnings": [],
+  "errors": [],
+  "visited_nodes": [
+    "classify_image",
+    "check_prediction",
+    "retrieve_information",
+    "check_evidence",
+    "generate_report",
+    "finish"
+  ],
+  "timings": [
+    {
+      "node": "classify_image",
+      "seconds": 0.0346
+    },
+    {
+      "node": "retrieve_information",
+      "seconds": 0.0171
+    }
+  ],
+  "total_seconds": 0.055
+}

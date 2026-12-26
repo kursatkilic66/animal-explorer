@@ -1,0 +1,9 @@
+{
+  "confidence_threshold": 0.91,
+  "selection_rule": "smallest threshold on the VALIDATION set with accepted accuracy >= 0.99",
+  "confidence_measure": "max softmax probability",
+  "val_coverage": 0.9487687517690349,
+  "val_accepted_accuracy": 0.9907517899761337,
+  "val_errors_caught": 0.7019230769230769,
+  "val_correct_rejected": 0.031496062992125984
+}

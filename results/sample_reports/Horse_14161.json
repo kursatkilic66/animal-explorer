@@ -1,0 +1,126 @@
+{
+  "image_path": "data/test_images/Horse_14161.jpg",
+  "true_label": "Horse",
+  "collection_name": "animal_explorer_kb",
+  "predicted_label": "Horse",
+  "confidence": 1.0,
+  "top_predictions": [
+    {
+      "label": "Horse",
+      "confidence": 1.0
+    },
+    {
+      "label": "Dog",
+      "confidence": 0.0
+    },
+    {
+      "label": "Chicken",
+      "confidence": 0.0
+    }
+  ],
+  "classification_status": "confident",
+  "retrieval_query": "Horse: identification and physical characteristics, habitat, diet and feeding, behavior, life cycle and interesting facts about the horse",
+  "retrieval_attempts": 1,
+  "retrieved_docs": [
+    {
+      "record_id": "KB-07-01",
+      "animal_label": "Horse",
+      "topic": "Identification",
+      "distance": 0.3223,
+      "similarity": 0.6777,
+      "text": "Horse. The horse is a large hoofed mammal in the family Equidae. It has a long neck, a mane, strong legs, and one main weight-bearing hoof on each foot. Horses are adapted for running and have large eyes positioned toward the sides of the head. Body size, coat pattern, and conformation vary among breeds.",
+      "sources": "Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care"
+    },
+    {
+      "record_id": "KB-07-03",
+      "animal_label": "Horse",
+      "topic": "Diet and feeding",
+      "distance": 0.3714,
+      "similarity": 0.6286,
+      "text": "Horse. Horses are herbivores that primarily eat grasses, hay, and other fibrous plant materials. Unlike cattle, they are hindgut fermenters: microbes in the cecum and colon help process plant fiber. Horses typically feed for many hours across the day. Diet changes must be managed carefully because their digestive systems are sensitive to abrupt changes.",
+      "sources": "Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care"
+    },
+    {
+      "record_id": "KB-07-06",
+      "animal_label": "Horse",
+      "topic": "Ecological role and interesting facts",
+      "distance": 0.3933,
+      "similarity": 0.6067,
+      "text": "Horse. Horses have been important in transportation, agriculture, sport, and companionship. Their leg anatomy and hooves support efficient movement over open terrain. Horses have a broad field of vision because their eyes are on the sides of the head. Regular hoof care and suitable exercise are essential for domestic horse welfare.",
+      "sources": "Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care"
+    },
+    {
+      "record_id": "KB-07-04",
+      "animal_label": "Horse",
+      "topic": "Behavior and communication",
+      "distance": 0.4285,
+      "similarity": 0.5715,
+      "text": "Horse. Horses are social animals that often form stable relationships in groups. As prey animals, they are attentive to sights and sounds and may flee perceived danger. They communicate through ear position, tail movement, posture, and vocalizations. Training uses learning and repetition, and handling should account for their size and flight responses.",
+      "sources": "Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care"
+    },
+    {
+      "record_id": "KB-07-05",
+      "animal_label": "Horse",
+      "topic": "Life cycle and reproduction",
+      "distance": 0.4462,
+      "similarity": 0.5538,
+      "text": "Horse. A female horse is a mare, an adult male is a stallion, and a young horse is a foal. Gestation lasts roughly 11 months, commonly producing a single foal. Healthy foals can stand and begin walking shortly after birth. Horses continue developing after early growth, and maturation timing depends on breed and individual factors.",
+      "sources": "Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care"
+    },
+    {
+      "record_id": "KB-07-02",
+      "animal_label": "Horse",
+      "topic": "Habitat and distribution",
+      "distance": 0.4487,
+      "similarity": 0.5513,
+      "text": "Horse. Domestic horses are kept on farms, ranches, pastures, and stables around the world. Feral horse populations also live in some grasslands and dry landscapes. Horses need appropriate forage, water, movement, and protection from hazardous weather. Pasture and stable management affect health, hoof condition, and well-being.",
+      "sources": "Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care"
+    }
+  ],
+  "evidence_ok": true,
+  "evidence_details": {
+    "n_retrieved": 6,
+    "n_relevant": 6,
+    "best_distance": 0.3223,
+    "rules": {
+      "best_distance_max": 0.48,
+      "passage_distance_max": 0.6,
+      "min_relevant_passages": 3
+    },
+    "covered_sections": [
+      "Behavior",
+      "Diet",
+      "General description",
+      "Habitat",
+      "Interesting facts",
+      "Life cycle"
+    ],
+    "missing_sections": [],
+    "attempt": 1
+  },
+  "retrieval_status": "sufficient",
+  "report": "# Animal Explorer Report: Horse\n\n## Animal Identification\n- **Predicted animal:** Horse\n- **Classification confidence:** 1.0000 (threshold 0.91)\n- **Top predictions:** Horse (1.000), Dog (0.000), Chicken (0.000)\n- **Image:** `Horse_14161.jpg`\n\n## Retrieved Animal Information\n### General description\nThe horse is a large hoofed mammal in the family Equidae. It has a long neck, a mane, strong legs, and one main weight-bearing hoof on each foot. Horses are adapted for running and have large eyes positioned toward the sides of the head. Body size, coat pattern, and conformation vary among breeds. [KB-07-01]\n\n### Habitat\nDomestic horses are kept on farms, ranches, pastures, and stables around the world. Feral horse populations also live in some grasslands and dry landscapes. Horses need appropriate forage, water, movement, and protection from hazardous weather. Pasture and stable management affect health, hoof condition, and well-being. [KB-07-02]\n\n### Diet\nHorses are herbivores that primarily eat grasses, hay, and other fibrous plant materials. Unlike cattle, they are hindgut fermenters: microbes in the cecum and colon help process plant fiber. Horses typically feed for many hours across the day. Diet changes must be managed carefully because their digestive systems are sensitive to abrupt changes. [KB-07-03]\n\n### Behavior\nHorses are social animals that often form stable relationships in groups. As prey animals, they are attentive to sights and sounds and may flee perceived danger. They communicate through ear position, tail movement, posture, and vocalizations. Training uses learning and repetition, and handling should account for their size and flight responses. [KB-07-04]\n\n### Life cycle\nA female horse is a mare, an adult male is a stallion, and a young horse is a foal. Gestation lasts roughly 11 months, commonly producing a single foal. Healthy foals can stand and begin walking shortly after birth. Horses continue developing after early growth, and maturation timing depends on breed and individual factors. [KB-07-05]\n\n### Interesting facts\nHorses have been important in transportation, agriculture, sport, and companionship. Their leg anatomy and hooves support efficient movement over open terrain. Horses have a broad field of vision because their eyes are on the sides of the head. Regular hoof care and suitable exercise are essential for domestic horse welfare. [KB-07-06]\n\n## Evidence\n| Record ID | Topic | Distance | Similarity | Sources |\n|---|---|---|---|---|\n| KB-07-01 | Identification | 0.3223 | 0.6777 | Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care |\n| KB-07-03 | Diet and feeding | 0.3714 | 0.6286 | Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care |\n| KB-07-06 | Ecological role and interesting facts | 0.3933 | 0.6067 | Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care |\n| KB-07-04 | Behavior and communication | 0.4285 | 0.5715 | Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care |\n| KB-07-05 | Life cycle and reproduction | 0.4462 | 0.5538 | Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care |\n| KB-07-02 | Habitat and distribution | 0.4487 | 0.5513 | Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care |\n\n## System Information\n- **Classification status:** confident\n- **Retrieval status:** sufficient\n- **Report type:** grounded\n- **Evidence check:** 6/6 relevant passages, best distance 0.3223, attempt 1\n- **Warnings:** none",
+  "report_type": "grounded",
+  "status": "completed (grounded)",
+  "warnings": [],
+  "errors": [],
+  "visited_nodes": [
+    "classify_image",
+    "check_prediction",
+    "retrieve_information",
+    "check_evidence",
+    "generate_report",
+    "finish"
+  ],
+  "timings": [
+    {
+      "node": "classify_image",
+      "seconds": 0.0283
+    },
+    {
+      "node": "retrieve_information",
+      "seconds": 0.0125
+    }
+  ],
+  "total_seconds": 0.044
+}

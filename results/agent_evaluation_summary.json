@@ -1,0 +1,35 @@
+{
+  "normal_run": {
+    "n_images": 30,
+    "n_classes": 10,
+    "classification_accuracy_all": 0.9667,
+    "n_confident": 28,
+    "n_uncertain": 2,
+    "accuracy_of_confident": 1.0,
+    "uncertain_that_were_wrong": 1,
+    "uncertain_that_were_correct": 1,
+    "wrong_but_confident (wrong-animal reports)": 0,
+    "report_types": {
+      "grounded": 28,
+      "uncertain": 2
+    },
+    "retrieval_precision_vs_predicted (grounded)": 1.0,
+    "retrieval_precision_vs_true (grounded)": 1.0,
+    "report_completeness (grounded)": 1.0,
+    "transition_correctness": 1.0,
+    "time_first_run_s (includes model loading)": 2.668,
+    "time_mean_s (excluding first)": 0.0427,
+    "time_median_s (excluding first)": 0.044,
+    "time_max_s (excluding first)": 0.055
+  },
+  "knowledge_gap_run": {
+    "collection": "animal_explorer_kb_no_elephant",
+    "n_images": 3,
+    "n_confidently_predicted_as_removed_animal": 3,
+    "no_evidence_reports": 3,
+    "fallback_used": 3,
+    "missing_evidence_handled": true,
+    "note": "images misclassified as another animal still get (wrong-animal) evidence, so they never reach the gap",
+    "transition_correctness": 1.0
+  }
+}

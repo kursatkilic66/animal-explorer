@@ -1,0 +1,126 @@
+{
+  "image_path": "data/test_images/Elephant_13319.jpg",
+  "true_label": "Elephant",
+  "collection_name": "animal_explorer_kb",
+  "predicted_label": "Elephant",
+  "confidence": 0.9998,
+  "top_predictions": [
+    {
+      "label": "Elephant",
+      "confidence": 0.9998
+    },
+    {
+      "label": "Dog",
+      "confidence": 0.0002
+    },
+    {
+      "label": "Cat",
+      "confidence": 0.0
+    }
+  ],
+  "classification_status": "confident",
+  "retrieval_query": "Elephant: identification and physical characteristics, habitat, diet and feeding, behavior, life cycle and interesting facts about the elephant",
+  "retrieval_attempts": 1,
+  "retrieved_docs": [
+    {
+      "record_id": "KB-06-02",
+      "animal_label": "Elephant",
+      "topic": "Habitat and distribution",
+      "distance": 0.3336,
+      "similarity": 0.6664,
+      "text": "Elephant. Elephants occur in parts of Africa and Asia, depending on species. Different populations live in savannas, forests, grasslands, and mixed habitats. They require access to large quantities of plant food and water and often move over wide areas. Habitat fragmentation and conflict with people can restrict movement and threaten populations.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant"
+    },
+    {
+      "record_id": "KB-06-03",
+      "animal_label": "Elephant",
+      "topic": "Diet and feeding",
+      "distance": 0.3418,
+      "similarity": 0.6582,
+      "text": "Elephant. Elephants are herbivores that consume grasses, leaves, twigs, bark, roots, and fruit, depending on season and habitat. Because of their large body size they spend much time feeding. The trunk helps gather food and draw water for drinking. Their digestive system processes plant matter, but much consumed material passes through incompletely digested.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant"
+    },
+    {
+      "record_id": "KB-06-01",
+      "animal_label": "Elephant",
+      "topic": "Identification",
+      "distance": 0.3548,
+      "similarity": 0.6452,
+      "text": "Elephant. Elephants are very large terrestrial mammals with a muscular trunk, thick skin, column-like legs, and broad ears. The trunk is an extended nose and upper lip used to smell, touch, drink, and manipulate objects. African and Asian elephants differ in ear shape, body proportions, and other features. Tusks are elongated upper incisors and are not present in every individual.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant"
+    },
+    {
+      "record_id": "KB-06-06",
+      "animal_label": "Elephant",
+      "topic": "Ecological role and interesting facts",
+      "distance": 0.4285,
+      "similarity": 0.5715,
+      "text": "Elephant. Elephants influence ecosystems by dispersing seeds, moving through vegetation, digging for water, and opening pathways. They are sometimes called ecosystem engineers. Important threats include habitat loss, human-elephant conflict, and poaching. Not all elephants have large visible tusks, and conservation status differs among elephant species.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant"
+    },
+    {
+      "record_id": "KB-06-05",
+      "animal_label": "Elephant",
+      "topic": "Life cycle and reproduction",
+      "distance": 0.4375,
+      "similarity": 0.5625,
+      "text": "Elephant. Elephants give birth to live calves. Gestation lasts approximately 22 months, among the longest of land mammals. Calves depend on milk and extended care, and other members of a family group may help protect young. Elephants mature slowly and can live for several decades. Reproduction rates are comparatively low, which makes population recovery slow.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant"
+    },
+    {
+      "record_id": "KB-06-04",
+      "animal_label": "Elephant",
+      "topic": "Behavior and communication",
+      "distance": 0.4463,
+      "similarity": 0.5537,
+      "text": "Elephant. Elephants have complex social relationships. Many female elephants and calves live in family groups, often led by an experienced adult female. They communicate using vocalizations, body posture, touch, and low-frequency sounds. Elephants can remember travel routes and sources of food or water. Social arrangements differ among populations and species.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant"
+    }
+  ],
+  "evidence_ok": true,
+  "evidence_details": {
+    "n_retrieved": 6,
+    "n_relevant": 6,
+    "best_distance": 0.3336,
+    "rules": {
+      "best_distance_max": 0.48,
+      "passage_distance_max": 0.6,
+      "min_relevant_passages": 3
+    },
+    "covered_sections": [
+      "Behavior",
+      "Diet",
+      "General description",
+      "Habitat",
+      "Interesting facts",
+      "Life cycle"
+    ],
+    "missing_sections": [],
+    "attempt": 1
+  },
+  "retrieval_status": "sufficient",
+  "report": "# Animal Explorer Report: Elephant\n\n## Animal Identification\n- **Predicted animal:** Elephant\n- **Classification confidence:** 0.9998 (threshold 0.91)\n- **Top predictions:** Elephant (1.000), Dog (0.000), Cat (0.000)\n- **Image:** `Elephant_13319.jpg`\n\n## Retrieved Animal Information\n### General description\nElephants are very large terrestrial mammals with a muscular trunk, thick skin, column-like legs, and broad ears. The trunk is an extended nose and upper lip used to smell, touch, drink, and manipulate objects. African and Asian elephants differ in ear shape, body proportions, and other features. Tusks are elongated upper incisors and are not present in every individual. [KB-06-01]\n\n### Habitat\nElephants occur in parts of Africa and Asia, depending on species. Different populations live in savannas, forests, grasslands, and mixed habitats. They require access to large quantities of plant food and water and often move over wide areas. Habitat fragmentation and conflict with people can restrict movement and threaten populations. [KB-06-02]\n\n### Diet\nElephants are herbivores that consume grasses, leaves, twigs, bark, roots, and fruit, depending on season and habitat. Because of their large body size they spend much time feeding. The trunk helps gather food and draw water for drinking. Their digestive system processes plant matter, but much consumed material passes through incompletely digested. [KB-06-03]\n\n### Behavior\nElephants have complex social relationships. Many female elephants and calves live in family groups, often led by an experienced adult female. They communicate using vocalizations, body posture, touch, and low-frequency sounds. Elephants can remember travel routes and sources of food or water. Social arrangements differ among populations and species. [KB-06-04]\n\n### Life cycle\nElephants give birth to live calves. Gestation lasts approximately 22 months, among the longest of land mammals. Calves depend on milk and extended care, and other members of a family group may help protect young. Elephants mature slowly and can live for several decades. Reproduction rates are comparatively low, which makes population recovery slow. [KB-06-05]\n\n### Interesting facts\nElephants influence ecosystems by dispersing seeds, moving through vegetation, digging for water, and opening pathways. They are sometimes called ecosystem engineers. Important threats include habitat loss, human-elephant conflict, and poaching. Not all elephants have large visible tusks, and conservation status differs among elephant species. [KB-06-06]\n\n## Evidence\n| Record ID | Topic | Distance | Similarity | Sources |\n|---|---|---|---|---|\n| KB-06-02 | Habitat and distribution | 0.3336 | 0.6664 | World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant |\n| KB-06-03 | Diet and feeding | 0.3418 | 0.6582 | World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant |\n| KB-06-01 | Identification | 0.3548 | 0.6452 | World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant |\n| KB-06-06 | Ecological role and interesting facts | 0.4285 | 0.5715 | World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant |\n| KB-06-05 | Life cycle and reproduction | 0.4375 | 0.5625 | World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant |\n| KB-06-04 | Behavior and communication | 0.4463 | 0.5537 | World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant |\n\n## System Information\n- **Classification status:** confident\n- **Retrieval status:** sufficient\n- **Report type:** grounded\n- **Evidence check:** 6/6 relevant passages, best distance 0.3336, attempt 1\n- **Warnings:** none",
+  "report_type": "grounded",
+  "status": "completed (grounded)",
+  "warnings": [],
+  "errors": [],
+  "visited_nodes": [
+    "classify_image",
+    "check_prediction",
+    "retrieve_information",
+    "check_evidence",
+    "generate_report",
+    "finish"
+  ],
+  "timings": [
+    {
+      "node": "classify_image",
+      "seconds": 0.0304
+    },
+    {
+      "node": "retrieve_information",
+      "seconds": 0.0105
+    }
+  ],
+  "total_seconds": 0.045
+}

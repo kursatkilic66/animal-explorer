@@ -1,0 +1,126 @@
+{
+  "image_path": "data/test_images/Sheep_17332.jpg",
+  "true_label": "Sheep",
+  "collection_name": "animal_explorer_kb",
+  "predicted_label": "Sheep",
+  "confidence": 1.0,
+  "top_predictions": [
+    {
+      "label": "Sheep",
+      "confidence": 1.0
+    },
+    {
+      "label": "Cow",
+      "confidence": 0.0
+    },
+    {
+      "label": "Squirrel",
+      "confidence": 0.0
+    }
+  ],
+  "classification_status": "confident",
+  "retrieval_query": "Sheep: identification and physical characteristics, habitat, diet and feeding, behavior, life cycle and interesting facts about the sheep",
+  "retrieval_attempts": 1,
+  "retrieved_docs": [
+    {
+      "record_id": "KB-08-02",
+      "animal_label": "Sheep",
+      "topic": "Habitat and distribution",
+      "distance": 0.3286,
+      "similarity": 0.6714,
+      "text": "Sheep. Sheep are raised in pastures, grasslands, hills, and farms across many climatic regions. They are often managed in flocks and may graze on terrain less suitable for some other livestock. Sheep need forage, clean water, shelter, and protection from predators and weather extremes. Land management influences pasture quality and animal health.",
+      "sources": "Encyclopaedia Britannica - Sheep; University of Minnesota Extension - Sheep"
+    },
+    {
+      "record_id": "KB-08-03",
+      "animal_label": "Sheep",
+      "topic": "Diet and feeding",
+      "distance": 0.3416,
+      "similarity": 0.6584,
+      "text": "Sheep. Sheep are herbivorous ruminants. Their diet usually includes pasture grasses, hay, and other forage plants. Microbes in the rumen help digest plant fibers, and sheep chew cud after regurgitating partially digested feed. Nutritional needs depend on growth stage, pregnancy, lactation, and forage conditions.",
+      "sources": "Encyclopaedia Britannica - Sheep; University of Minnesota Extension - Sheep"
+    },
+    {
+      "record_id": "KB-08-01",
+      "animal_label": "Sheep",
+      "topic": "Identification",
+      "distance": 0.3571,
+      "similarity": 0.6429,
+      "text": "Sheep. Domestic sheep are medium-sized hoofed mammals in the family Bovidae. They commonly have a woolly coat, a short tail, and cloven hooves. Some breeds have horns while others are naturally hornless. Sheep are related to goats but are a different domestic species. The appearance of sheep varies according to breed and whether the fleece has been shorn.",
+      "sources": "Encyclopaedia Britannica - Sheep; University of Minnesota Extension - Sheep"
+    },
+    {
+      "record_id": "KB-08-05",
+      "animal_label": "Sheep",
+      "topic": "Life cycle and reproduction",
+      "distance": 0.3909,
+      "similarity": 0.6091,
+      "text": "Sheep. A female sheep is a ewe, a male is a ram, and a young sheep is a lamb. Pregnancy lasts about five months. Ewes may produce one or more lambs depending on breed, age, and conditions. Lambs nurse and gradually begin grazing as they grow. Sheep breeds differ in growth rates, wool production, and reproductive traits.",
+      "sources": "Encyclopaedia Britannica - Sheep; University of Minnesota Extension - Sheep"
+    },
+    {
+      "record_id": "KB-08-06",
+      "animal_label": "Sheep",
+      "topic": "Ecological role and interesting facts",
+      "distance": 0.4224,
+      "similarity": 0.5776,
+      "text": "Sheep. People raise sheep for wool, meat, milk, and land management. Wool is a natural fiber that can be spun or woven into textiles. Grazing sheep can shape plant communities; effects depend on stocking pressure and habitat. Sheep are an example of how domestication and selective breeding create diverse physical and production traits.",
+      "sources": "Encyclopaedia Britannica - Sheep; University of Minnesota Extension - Sheep"
+    },
+    {
+      "record_id": "KB-08-04",
+      "animal_label": "Sheep",
+      "topic": "Behavior and communication",
+      "distance": 0.4267,
+      "similarity": 0.5733,
+      "text": "Sheep. Sheep are highly social animals that tend to stay together in groups. Their flocking behavior provides protection and makes coordinated movement possible. Sheep communicate through bleats and body posture, and they recognize familiar flock members. They may be cautious around unfamiliar objects, sudden movement, or predators.",
+      "sources": "Encyclopaedia Britannica - Sheep; University of Minnesota Extension - Sheep"
+    }
+  ],
+  "evidence_ok": true,
+  "evidence_details": {
+    "n_retrieved": 6,
+    "n_relevant": 6,
+    "best_distance": 0.3286,
+    "rules": {
+      "best_distance_max": 0.48,
+      "passage_distance_max": 0.6,
+      "min_relevant_passages": 3
+    },
+    "covered_sections": [
+      "Behavior",
+      "Diet",
+      "General description",
+      "Habitat",
+      "Interesting facts",
+      "Life cycle"
+    ],
+    "missing_sections": [],
+    "attempt": 1
+  },
+  "retrieval_status": "sufficient",
+  "report": "# Animal Explorer Report: Sheep\n\n## Animal Identification\n- **Predicted animal:** Sheep\n- **Classification confidence:** 1.0000 (threshold 0.91)\n- **Top predictions:** Sheep (1.000), Cow (0.000), Squirrel (0.000)\n- **Image:** `Sheep_17332.jpg`\n\n## Retrieved Animal Information\n### General description\nDomestic sheep are medium-sized hoofed mammals in the family Bovidae. They commonly have a woolly coat, a short tail, and cloven hooves. Some breeds have horns while others are naturally hornless. Sheep are related to goats but are a different domestic species. The appearance of sheep varies according to breed and whether the fleece has been shorn. [KB-08-01]\n\n### Habitat\nSheep are raised in pastures, grasslands, hills, and farms across many climatic regions. They are often managed in flocks and may graze on terrain less suitable for some other livestock. Sheep need forage, clean water, shelter, and protection from predators and weather extremes. Land management influences pasture quality and animal health. [KB-08-02]\n\n### Diet\nSheep are herbivorous ruminants. Their diet usually includes pasture grasses, hay, and other forage plants. Microbes in the rumen help digest plant fibers, and sheep chew cud after regurgitating partially digested feed. Nutritional needs depend on growth stage, pregnancy, lactation, and forage conditions. [KB-08-03]\n\n### Behavior\nSheep are highly social animals that tend to stay together in groups. Their flocking behavior provides protection and makes coordinated movement possible. Sheep communicate through bleats and body posture, and they recognize familiar flock members. They may be cautious around unfamiliar objects, sudden movement, or predators. [KB-08-04]\n\n### Life cycle\nA female sheep is a ewe, a male is a ram, and a young sheep is a lamb. Pregnancy lasts about five months. Ewes may produce one or more lambs depending on breed, age, and conditions. Lambs nurse and gradually begin grazing as they grow. Sheep breeds differ in growth rates, wool production, and reproductive traits. [KB-08-05]\n\n### Interesting facts\nPeople raise sheep for wool, meat, milk, and land management. Wool is a natural fiber that can be spun or woven into textiles. Grazing sheep can shape plant communities; effects depend on stocking pressure and habitat. Sheep are an example of how domestication and selective breeding create diverse physical and production traits. [KB-08-06]\n\n## Evidence\n| Record ID | Topic | Distance | Similarity | Sources |\n|---|---|---|---|---|\n| KB-08-02 | Habitat and distribution | 0.3286 | 0.6714 | Encyclopaedia Britannica - Sheep; University of Minnesota Extension - Sheep |\n| KB-08-03 | Diet and feeding | 0.3416 | 0.6584 | Encyclopaedia Britannica - Sheep; University of Minnesota Extension - Sheep |\n| KB-08-01 | Identification | 0.3571 | 0.6429 | Encyclopaedia Britannica - Sheep; University of Minnesota Extension - Sheep |\n| KB-08-05 | Life cycle and reproduction | 0.3909 | 0.6091 | Encyclopaedia Britannica - Sheep; University of Minnesota Extension - Sheep |\n| KB-08-06 | Ecological role and interesting facts | 0.4224 | 0.5776 | Encyclopaedia Britannica - Sheep; University of Minnesota Extension - Sheep |\n| KB-08-04 | Behavior and communication | 0.4267 | 0.5733 | Encyclopaedia Britannica - Sheep; University of Minnesota Extension - Sheep |\n\n## System Information\n- **Classification status:** confident\n- **Retrieval status:** sufficient\n- **Report type:** grounded\n- **Evidence check:** 6/6 relevant passages, best distance 0.3286, attempt 1\n- **Warnings:** none",
+  "report_type": "grounded",
+  "status": "completed (grounded)",
+  "warnings": [],
+  "errors": [],
+  "visited_nodes": [
+    "classify_image",
+    "check_prediction",
+    "retrieve_information",
+    "check_evidence",
+    "generate_report",
+    "finish"
+  ],
+  "timings": [
+    {
+      "node": "classify_image",
+      "seconds": 0.0291
+    },
+    {
+      "node": "retrieve_information",
+      "seconds": 0.0187
+    }
+  ],
+  "total_seconds": 0.05
+}

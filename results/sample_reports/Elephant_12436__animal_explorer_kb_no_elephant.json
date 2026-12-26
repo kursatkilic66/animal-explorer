@@ -1,0 +1,79 @@
+{
+  "image_path": "data/test_images/Elephant_12436.jpg",
+  "true_label": "Elephant",
+  "collection_name": "animal_explorer_kb_no_elephant",
+  "predicted_label": "Elephant",
+  "confidence": 0.9963,
+  "top_predictions": [
+    {
+      "label": "Elephant",
+      "confidence": 0.9963
+    },
+    {
+      "label": "Horse",
+      "confidence": 0.0012
+    },
+    {
+      "label": "Dog",
+      "confidence": 0.0009
+    }
+  ],
+  "classification_status": "confident",
+  "retrieval_query": "Elephant: per-section queries ['description', 'habitat', 'diet', 'behavior', 'life_cycle', 'interesting_facts']",
+  "retrieval_attempts": 2,
+  "retrieved_docs": [],
+  "evidence_ok": false,
+  "evidence_details": {
+    "n_retrieved": 0,
+    "n_relevant": 0,
+    "best_distance": null,
+    "rules": {
+      "best_distance_max": 0.48,
+      "passage_distance_max": 0.6,
+      "min_relevant_passages": 3
+    },
+    "covered_sections": [],
+    "missing_sections": [
+      "General description",
+      "Habitat",
+      "Diet",
+      "Behavior",
+      "Life cycle",
+      "Interesting facts"
+    ],
+    "attempt": 2
+  },
+  "retrieval_status": "insufficient",
+  "report": "# Animal Explorer Report: Elephant (insufficient evidence)\n\n## Animal Identification\n- **Predicted animal:** Elephant\n- **Classification confidence:** 0.9963 (threshold 0.91)\n- **Top predictions:** Elephant (0.996), Horse (0.001), Dog (0.001)\n- **Image:** `Elephant_12436.jpg`\n\n## Retrieved Animal Information\nSufficient evidence about **Elephant** could not be retrieved from the knowledge base after 2 attempt(s). No animal facts are presented, to avoid unsupported claims.\n\n## Evidence\nNo passages were returned.\n\n## System Information\n- **Classification status:** confident\n- **Retrieval status:** insufficient\n- **Report type:** no_evidence\n- **Evidence check:** 0/0 relevant passages, best distance None, attempt 2\n- **Warnings:** First retrieval was insufficient; fallback per-section retrieval was used.",
+  "report_type": "no_evidence",
+  "status": "completed (no_evidence)",
+  "warnings": [
+    "First retrieval was insufficient; fallback per-section retrieval was used."
+  ],
+  "errors": [],
+  "visited_nodes": [
+    "classify_image",
+    "check_prediction",
+    "retrieve_information",
+    "check_evidence",
+    "fallback_retrieval",
+    "check_evidence",
+    "no_evidence_report",
+    "finish"
+  ],
+  "timings": [
+    {
+      "node": "classify_image",
+      "seconds": 0.0287
+    },
+    {
+      "node": "retrieve_information",
+      "seconds": 1.0778
+    },
+    {
+      "node": "fallback_retrieval",
+      "seconds": 0.0604
+    }
+  ],
+  "total_seconds": 1.172
+}

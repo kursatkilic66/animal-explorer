@@ -1,0 +1,43 @@
+{
+  "image_path": "data/failure_images/Cow_as_Cow_5984.png",
+  "true_label": "Cow",
+  "collection_name": "animal_explorer_kb",
+  "predicted_label": "Cow",
+  "confidence": 0.2916,
+  "top_predictions": [
+    {
+      "label": "Cow",
+      "confidence": 0.2916
+    },
+    {
+      "label": "Sheep",
+      "confidence": 0.2821
+    },
+    {
+      "label": "Dog",
+      "confidence": 0.2196
+    }
+  ],
+  "classification_status": "uncertain",
+  "retrieval_status": "skipped",
+  "report": "# Animal Explorer Report: Uncertain classification\n\n## Animal Identification\n- **Predicted animal:** Cow\n- **Classification confidence:** 0.2916 (threshold 0.91)\n- **Top predictions:** Cow (0.292), Sheep (0.282), Dog (0.220)\n- **Image:** `Cow_as_Cow_5984.png`\n\n## Retrieved Animal Information\nThe classifier's confidence (0.292) is below the reliability threshold (0.91). The prediction is **not** treated as reliable, so no animal facts are presented. Please check the image or confirm the animal manually.\n\n## Evidence\nNo knowledge base passages were retrieved (retrieval skipped).\n\n## System Information\n- **Classification status:** uncertain\n- **Retrieval status:** skipped\n- **Report type:** uncertain\n- **Warnings:** Low classification confidence: 0.292 < threshold 0.91",
+  "report_type": "uncertain",
+  "status": "completed (uncertain)",
+  "warnings": [
+    "Low classification confidence: 0.292 < threshold 0.91"
+  ],
+  "errors": [],
+  "visited_nodes": [
+    "classify_image",
+    "check_prediction",
+    "uncertain_report",
+    "finish"
+  ],
+  "timings": [
+    {
+      "node": "classify_image",
+      "seconds": 0.0301
+    }
+  ],
+  "total_seconds": 0.035
+}
