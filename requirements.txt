@@ -16,3 +16,6 @@ sentence-transformers==6.3.0
 langgraph==1.3.5
 langsmith==0.18.0
 python-dotenv==1.2.4
+
+# Optional user interface
+gradio==6.34.0

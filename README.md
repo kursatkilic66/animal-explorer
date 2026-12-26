@@ -33,6 +33,7 @@ copy .env.example .env      # then put your LangSmith API key into .env
 | 9 | Evaluation results | `results/test_metrics.json`, `results/confusion_matrix.png`, `results/training_curves.png`, `results/agent_evaluation.md`, `results/agent_failure_cases.md` |
 | 10 | Generated animal reports | `results/sample_reports/` |
 | 11 | Technical report | `report.pdf` |
+| Bonus | Gradio user interface | `src/app.py` |
 
 ## Project layout
 
@@ -46,11 +47,12 @@ copy .env.example .env      # then put your LangSmith API key into .env
 | `src/classify.py` | Inference: image -> predicted class, confidence, top-3 |
 | `src/agent.py` | Task 4–5: LangGraph StateGraph (state, nodes, conditional routing), compiled with `graph.compile()` |
 | `src/main.py` | Entry point: runs the compiled agent, saves reports, exports the graph |
+| `src/app.py` | Optional Gradio interface for the same compiled agent |
 | `src/utils.py` | Seed and environment helpers (the notebooks define the same settings inline) |
 | `src/export_test_images.py` | Saves held-out test images (3 per class, seed 42) as files |
 | `src/evaluate_agent.py` | Task 8: end-to-end evaluation (30 images + knowledge-gap run, `--failure-cases`) |
 | `src/export_failure_cases.py` | Selects classifier failure cases from the test split for the limitations analysis |
-| `results/langsmith/` | LangSmith trace screenshots (success, uncertain, missing evidence) |
+| `results/langsmith/` | LangSmith trace screenshots (success, retrieval output, uncertain, missing evidence) |
 | `report.pdf` | Technical report |
 | `knowledge_base/` | Provided knowledge base (only the JSONL file is indexed) |
 | `models/best_model/` | Trained EfficientNet-B0 checkpoint |
@@ -82,6 +84,14 @@ python src/evaluate_agent.py --no-trace       # Task 8: 30 images + knowledge-ga
 python src/export_failure_cases.py            # classifier failure cases from the test split
 python src/evaluate_agent.py --no-trace --failure-cases
 ```
+
+### User interface (optional)
+
+```powershell
+python src/app.py                             # opens http://127.0.0.1:7860
+```
+
+Upload a photo and press **Identify animal**. The page shows the prediction, the agent path and the report. It needs the ChromaDB collection (`build_vector_db.py`); LangSmith tracing is switched off if `.env` has no real key. Press `Ctrl+C` in the terminal to stop it.
 
 ### Agent decisions
 
